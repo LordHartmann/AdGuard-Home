@@ -1,0 +1,4 @@
+! Title: Personal DNS Blocklist
+! Description: Addition to Hagezi Ultimate and Hosts1 lite
+! Last Update: 20.10.2025
+||bild.de^
